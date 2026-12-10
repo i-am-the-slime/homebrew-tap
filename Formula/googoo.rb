@@ -1,22 +1,22 @@
 class Googoo < Formula
   desc "PureScript compiler with a Go backend"
   homepage "https://github.com/i-am-the-slime/iris-go-backend"
-  version "0.1.19-go.3"
+  version "0.1.19-go.5"
   license "BSD-3-Clause"
 
   on_macos do
     url "https://github.com/i-am-the-slime/iris-go-backend/releases/download/v#{version}/googoo-universal-apple-darwin.tar.gz"
-    sha256 "f25374771ff751d6372ea5ff7744a1807cd9b16885a0eb0543da0a69e423bb87"
+    sha256 "67f86d2b34105083c7c5d0bc4556e2444a4f6daa84680e9e7b82059e8bba50e2"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/i-am-the-slime/iris-go-backend/releases/download/v#{version}/googoo-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b208aefb54f4c163968c29f548c290692357f40541ef45c6dd3efb8faea9cd60"
+      sha256 "4d51216a15271dfd8ea6199ae543d6dacdf79d1a0eb2119196d7139771fa0889"
     end
     on_intel do
       url "https://github.com/i-am-the-slime/iris-go-backend/releases/download/v#{version}/googoo-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e7fc59cbfab0a5de68fb7274dddb06566f68b85d07f94c150026f561168a7432"
+      sha256 "fb269aa1591df7ba458cfcc4b937f620ed2712b66cd30b69fd7eb45930e6b03f"
     end
   end
 
