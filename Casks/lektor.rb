@@ -1,6 +1,6 @@
 cask "lektor" do
-  version "0.2.0"
-  sha256 "2a134974a185999e0357fc5bce75da76c20c7d5a1df5f6f6e686632d5b42daab"
+  version "0.2.1"
+  sha256 "cac00dafc562b17b867aca56ce26486b265279104643580fdffc435af5f8d9c2"
 
   url "https://github.com/i-am-the-slime/homebrew-tap/releases/download/lektor-#{version}/Lektor-macos-arm64.zip"
   name "Lektor"
